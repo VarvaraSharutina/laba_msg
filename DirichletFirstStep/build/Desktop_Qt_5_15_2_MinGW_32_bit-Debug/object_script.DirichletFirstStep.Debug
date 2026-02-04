@@ -1,0 +1,15 @@
+debug/Dirichlet2step.o
+debug/Dirichle3StepModel.o
+debug/DirichletDisplayWidget.o
+debug/DirichletSolverModel.o
+debug/DirichletSolverModel2.o
+debug/DirichletWidget.o
+debug/main.o
+debug/mainwindow.o
+debug/moc_Dirichlet2step.o
+debug/moc_Dirichle3StepModel.o
+debug/moc_DirichletDisplayWidget.o
+debug/moc_DirichletSolverModel.o
+debug/moc_DirichletSolverModel2.o
+debug/moc_DirichletWidget.o
+debug/moc_mainwindow.o

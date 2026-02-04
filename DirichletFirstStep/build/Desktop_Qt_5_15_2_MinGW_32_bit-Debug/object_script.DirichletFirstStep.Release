@@ -1,0 +1,15 @@
+release/Dirichlet2step.o
+release/Dirichle3StepModel.o
+release/DirichletDisplayWidget.o
+release/DirichletSolverModel.o
+release/DirichletSolverModel2.o
+release/DirichletWidget.o
+release/main.o
+release/mainwindow.o
+release/moc_Dirichlet2step.o
+release/moc_Dirichle3StepModel.o
+release/moc_DirichletDisplayWidget.o
+release/moc_DirichletSolverModel.o
+release/moc_DirichletSolverModel2.o
+release/moc_DirichletWidget.o
+release/moc_mainwindow.o
